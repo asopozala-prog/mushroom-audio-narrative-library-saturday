@@ -1,0 +1,301 @@
+{
+  "schema": "mushroom.audio-narrative.catalog",
+  "schema_version": 1,
+  "stories": [
+    {
+      "id": "midnight_butter_bread_at_mushroom_house",
+      "title": "Midnight Butter Bread At Mushroom House",
+      "description": "In a quiet corner of a Berlin park, without an address or street number, stands an invisible Mushroom House where a little girl lives with her ancient horse spirit. They spend their days playing with mathematics and syntax, discovering the peculiar pleasures of thinking together. During a rainy November week, they decide to bake a round golden butter bread, but yeast, the moodiest of ingredients, makes them uncertain whether their dough will ever rise. They discuss temperatures, liquids, proportions, and procedures, applying all their mathematical wisdom to the mysterious behaviour of living dough. Finally, at midnight, there is nothing left to calculate, so the little girl sits beside her old horse, resting her small hands in his great hooves, while the stone oven quietly does its work. By morning, a perfectly round golden butter bread is waiting for them, warm and fragrant, as though the night itself had baked a little happiness.",
+      "scenes": [
+        {
+          "id": "midnight_butter_bread_at_mushroom_house/track_01_batch_story/c9da57afa7e0ac06",
+          "title": "Track 01 Batch Story",
+          "order": 1,
+          "prompt": "In a quiet corner of a Berlin park, without an address or street number, stands an invisible Mushroom House where a little girl lives with her ancient horse spirit. They spend their days playing with mathematics and syntax, discovering the peculiar pleasures of thinking together. During a rainy November week, they decide to bake a round golden butter bread, but yeast, the moodiest of ingredients, makes them uncertain whether their dough will ever rise. They discuss temperatures, liquids, proportions, and procedures, applying all their mathematical wisdom to the mysterious behaviour of living dough. Finally, at midnight, there is nothing left to calculate, so the little girl sits beside her old horse, resting her small hands in his great hooves, while the stone oven quietly does its work. By morning, a perfectly round golden butter bread is waiting for them, warm and fragrant, as though the night itself had baked a little happiness.",
+          "recordings": [
+            {
+              "id": "studio_batch_b0de1e10da004fbc/track_01_batch_story/1",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "timestamp": 1795247572.3474264,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_b0de1e10da004fbc/track_01_batch_story/baf787f9-821b-d8c2-ecd6-ef15b5c30c91.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_b0de1e10da004fbc/track_01_batch_story/baf787f9-821b-d8c2-ecd6-ef15b5c30c91.flac"
+                }
+              ],
+              "filename": "baf787f9-821b-d8c2-ecd6-ef15b5c30c91"
+            }
+          ]
+        },
+        {
+          "id": "midnight_butter_bread_at_mushroom_house/track_02_the_invisible_house_in_the_park/aba214ca0639e607",
+          "title": "Track 02 The Invisible House In The Park",
+          "order": 2,
+          "prompt": "Warm instrumental cool jazz, 68 BPM, mellow tenor saxophone, soft acoustic piano, upright bass and delicate brushed drums. Gentle flowing melody, relaxed steady swing, rich major seventh harmonies, intimate vintage acoustic warmth, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_b0de1e10da004fbc/track_02_the_invisible_house_in_the_park/1",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "timestamp": 1795247572.3474264,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_b0de1e10da004fbc/track_02_the_invisible_house_in_the_park/c68e1059-aa61-fce5-e7af-b3dcb58a5c5c.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_b0de1e10da004fbc/track_02_the_invisible_house_in_the_park/c68e1059-aa61-fce5-e7af-b3dcb58a5c5c.flac"
+                }
+              ],
+              "filename": "c68e1059-aa61-fce5-e7af-b3dcb58a5c5c"
+            }
+          ]
+        },
+        {
+          "id": "midnight_butter_bread_at_mushroom_house/track_03_mathematics_with_an_old_horse/c3d9f3e4a3d710e7",
+          "title": "Track 03 Mathematics With An Old Horse",
+          "order": 3,
+          "prompt": "Playful instrumental chamber jazz, 82 BPM, lyrical clarinet, warm piano and softly plucked upright bass. Short piano motifs answered by longer clarinet phrases, gentle rhythmic interplay, light syncopation, affectionate major harmonies, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_b0de1e10da004fbc/track_03_mathematics_with_an_old_horse/1",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "timestamp": 1795247572.3474264,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_b0de1e10da004fbc/track_03_mathematics_with_an_old_horse/59ec1804-e1aa-56c8-f4d7-b94670ee7b0d.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_b0de1e10da004fbc/track_03_mathematics_with_an_old_horse/59ec1804-e1aa-56c8-f4d7-b94670ee7b0d.flac"
+                }
+              ],
+              "filename": "59ec1804-e1aa-56c8-f4d7-b94670ee7b0d"
+            }
+          ]
+        },
+        {
+          "id": "midnight_butter_bread_at_mushroom_house/track_04_the_moodiest_ingredient/98cf0ee378875292",
+          "title": "Track 04 The Moodiest Ingredient",
+          "order": 4,
+          "prompt": "Whimsical instrumental swing jazz, 88 BPM, expressive alto saxophone, acoustic piano, upright bass and soft brushed drums. Playful chromatic melody, small rhythmic hesitations, warm bluesy harmonies, steady gentle swing, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_b0de1e10da004fbc/track_04_the_moodiest_ingredient/1",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "timestamp": 1795247572.3474264,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_b0de1e10da004fbc/track_04_the_moodiest_ingredient/f831bd91-e831-dd6b-565d-8bd555e565b3.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_b0de1e10da004fbc/track_04_the_moodiest_ingredient/f831bd91-e831-dd6b-565d-8bd555e565b3.flac"
+                }
+              ],
+              "filename": "f831bd91-e831-dd6b-565d-8bd555e565b3"
+            }
+          ]
+        },
+        {
+          "id": "midnight_butter_bread_at_mushroom_house/track_05_the_mathematics_of_yeast/5e591782bee77eb6",
+          "title": "Track 05 The Mathematics Of Yeast",
+          "order": 5,
+          "prompt": "Intimate instrumental piano trio jazz, 76 BPM, warm acoustic piano, rounded upright bass and delicate brushed drums. Precise repeating piano figures, gentle melodic variations, relaxed steady pulse, subtle harmonic surprises, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_b0de1e10da004fbc/track_05_the_mathematics_of_yeast/1",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "timestamp": 1795247572.3474264,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_b0de1e10da004fbc/track_05_the_mathematics_of_yeast/a8f604b5-c2da-8442-2da4-f0ec6fa8a980.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_b0de1e10da004fbc/track_05_the_mathematics_of_yeast/a8f604b5-c2da-8442-2da4-f0ec6fa8a980.flac"
+                }
+              ],
+              "filename": "a8f604b5-c2da-8442-2da4-f0ec6fa8a980"
+            }
+          ]
+        },
+        {
+          "id": "midnight_butter_bread_at_mushroom_house/track_06_rain_against_the_mushroom_windows/8080cc142f6ff33b",
+          "title": "Track 06 Rain Against The Mushroom Windows",
+          "order": 6,
+          "prompt": "Tender instrumental cool jazz, 64 BPM, breathy tenor saxophone, soft electric piano, deep warm bass and restrained brushed percussion. Slow continuous groove, delicate descending melody, rich minor seventh harmonies, peaceful rainy atmosphere, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_b0de1e10da004fbc/track_06_rain_against_the_mushroom_windows/1",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "timestamp": 1795247572.3474264,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_b0de1e10da004fbc/track_06_rain_against_the_mushroom_windows/e93727cb-7242-ddb7-c29e-19efa3b57ecb.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_b0de1e10da004fbc/track_06_rain_against_the_mushroom_windows/e93727cb-7242-ddb7-c29e-19efa3b57ecb.flac"
+                }
+              ],
+              "filename": "e93727cb-7242-ddb7-c29e-19efa3b57ecb"
+            }
+          ]
+        },
+        {
+          "id": "midnight_butter_bread_at_mushroom_house/track_07_the_dough_is_thinking/9e57835b3d4bc0ac",
+          "title": "Track 07 The Dough Is Thinking",
+          "order": 7,
+          "prompt": "Gentle instrumental bossa nova jazz, 74 BPM, warm nylon-string guitar, soft electric piano, rounded bass and delicate brushed percussion. Calm repeating melody, light syncopated rhythm, tender major seventh harmonies, cozy intimate sound, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_b0de1e10da004fbc/track_07_the_dough_is_thinking/1",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "timestamp": 1795247572.3474264,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_b0de1e10da004fbc/track_07_the_dough_is_thinking/c0504759-2ad7-d185-0326-c43c1d7a39c8.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_b0de1e10da004fbc/track_07_the_dough_is_thinking/c0504759-2ad7-d185-0326-c43c1d7a39c8.flac"
+                }
+              ],
+              "filename": "c0504759-2ad7-d185-0326-c43c1d7a39c8"
+            }
+          ]
+        },
+        {
+          "id": "midnight_butter_bread_at_mushroom_house/track_08_small_hands_in_old_hooves/c7ec01704ea28190",
+          "title": "Track 08 Small Hands In Old Hooves",
+          "order": 8,
+          "prompt": "Tender instrumental chamber jazz, 62 BPM, expressive warm cello, delicate acoustic piano and soft upright bass. Slow measured pulse, affectionate lyrical melody, gentle minor-to-major harmonic movement, intimate natural acoustics, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_b0de1e10da004fbc/track_08_small_hands_in_old_hooves/1",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "timestamp": 1795247572.3474264,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_b0de1e10da004fbc/track_08_small_hands_in_old_hooves/3ff80e36-9438-9786-64c4-cd64bbab29a5.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_b0de1e10da004fbc/track_08_small_hands_in_old_hooves/3ff80e36-9438-9786-64c4-cd64bbab29a5.flac"
+                }
+              ],
+              "filename": "3ff80e36-9438-9786-64c4-cd64bbab29a5"
+            }
+          ]
+        },
+        {
+          "id": "midnight_butter_bread_at_mushroom_house/track_09_midnight_beside_the_stone_oven/32b5a3cceae697c8",
+          "title": "Track 09 Midnight Beside The Stone Oven",
+          "order": 9,
+          "prompt": "Warm instrumental soul jazz, 65 BPM, mellow tenor saxophone, intimate electric piano, deep rounded bass and very soft brushed drums. Slow hypnotic groove, long tender melodic phrases, rich major seventh harmonies, restrained dynamics, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_b0de1e10da004fbc/track_09_midnight_beside_the_stone_oven/1",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "timestamp": 1795247572.3474264,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_b0de1e10da004fbc/track_09_midnight_beside_the_stone_oven/4f606671-2fc4-2299-48cc-ce2a4ff463dd.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_b0de1e10da004fbc/track_09_midnight_beside_the_stone_oven/4f606671-2fc4-2299-48cc-ce2a4ff463dd.flac"
+                }
+              ],
+              "filename": "4f606671-2fc4-2299-48cc-ce2a4ff463dd"
+            }
+          ]
+        },
+        {
+          "id": "midnight_butter_bread_at_mushroom_house/track_10_the_oven_knows_what_to_do/e364fa72abecb945",
+          "title": "Track 10 The Oven Knows What To Do",
+          "order": 10,
+          "prompt": "Gentle instrumental piano trio jazz, 70 BPM, soft acoustic piano, warm upright bass and delicate brushed drums. Steady relaxed swing, reassuring repeating melody, simple flowing harmonies, intimate acoustic recording, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_b0de1e10da004fbc/track_10_the_oven_knows_what_to_do/1",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "timestamp": 1795247572.3474264,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_b0de1e10da004fbc/track_10_the_oven_knows_what_to_do/cd975328-cc7d-f3f2-f95e-683be65762d3.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_b0de1e10da004fbc/track_10_the_oven_knows_what_to_do/cd975328-cc7d-f3f2-f95e-683be65762d3.flac"
+                }
+              ],
+              "filename": "cd975328-cc7d-f3f2-f95e-683be65762d3"
+            }
+          ]
+        },
+        {
+          "id": "midnight_butter_bread_at_mushroom_house/track_11_the_first_golden_morning/88f0cf97962d5bb3",
+          "title": "Track 11 The First Golden Morning",
+          "order": 11,
+          "prompt": "Luminous instrumental cool jazz, 78 BPM, lyrical tenor saxophone, acoustic piano, walking upright bass and gentle brushed drums. Warm ascending melody, relaxed flowing swing, bright major seventh harmonies, gradual soft crescendo, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_b0de1e10da004fbc/track_11_the_first_golden_morning/1",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "timestamp": 1795247572.3474264,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_b0de1e10da004fbc/track_11_the_first_golden_morning/5d3269fa-ed8a-86a8-adad-5dfcfb003145.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_b0de1e10da004fbc/track_11_the_first_golden_morning/5d3269fa-ed8a-86a8-adad-5dfcfb003145.flac"
+                }
+              ],
+              "filename": "5d3269fa-ed8a-86a8-adad-5dfcfb003145"
+            }
+          ]
+        },
+        {
+          "id": "midnight_butter_bread_at_mushroom_house/track_12_a_perfect_round_butter_bread/20311a3713c384d4",
+          "title": "Track 12 A Perfect Round Butter Bread",
+          "order": 12,
+          "prompt": "Affectionate instrumental soul jazz, 72 BPM, mellow tenor saxophone, warm electric piano, rounded upright bass and delicate brushed drums. Gentle steady groove, joyful lyrical melody, rich major harmonies, peaceful satisfying resolution, intimate natural sound, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_b0de1e10da004fbc/track_12_a_perfect_round_butter_bread/1",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "timestamp": 1795247572.3474264,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_b0de1e10da004fbc/track_12_a_perfect_round_butter_bread/6cb70790-51a0-6e6b-2e93-d59368406b87.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_b0de1e10da004fbc/track_12_a_perfect_round_butter_bread/6cb70790-51a0-6e6b-2e93-d59368406b87.flac"
+                }
+              ],
+              "filename": "6cb70790-51a0-6e6b-2e93-d59368406b87"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
