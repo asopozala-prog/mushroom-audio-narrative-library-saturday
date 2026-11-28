@@ -296,6 +296,693 @@
           ]
         }
       ]
+    },
+    {
+      "id": "winter_sunlight_the_temple_without_an_altar",
+      "title": "Winter Sunlight The Temple Without An Altar",
+      "description": "On a cold winter day in Berlin, sunlight enters the city like a visitor who has travelled a very long way. It falls across bare branches, pale walls, empty benches, and quiet windows, transforming ordinary places into a temple of the seasons, a temple without an altar and without a god. Nothing is worshipped there, yet the light feels divine, as though the world has made a small room in which human longing may rest. People carry words they cannot always speak, addressed to those they keep close in their hearts, whether nearby, far away, or no longer reachable. In this permanent waiting room of winter sunlight, every unspoken thought becomes a letter folded into an envelope made of silence. The light does not promise that the letters will arrive; it simply receives them, holding their tenderness for a little while before the afternoon fades.",
+      "scenes": [
+        {
+          "id": "winter_sunlight_the_temple_without_an_altar/track_01_batch_story/40225f0c39277b4d",
+          "title": "Track 01 Batch Story",
+          "order": 1,
+          "prompt": "On a cold winter day in Berlin, sunlight enters the city like a visitor who has travelled a very long way. It falls across bare branches, pale walls, empty benches, and quiet windows, transforming ordinary places into a temple of the seasons, a temple without an altar and without a god. Nothing is worshipped there, yet the light feels divine, as though the world has made a small room in which human longing may rest. People carry words they cannot always speak, addressed to those they keep close in their hearts, whether nearby, far away, or no longer reachable. In this permanent waiting room of winter sunlight, every unspoken thought becomes a letter folded into an envelope made of silence. The light does not promise that the letters will arrive; it simply receives them, holding their tenderness for a little while before the afternoon fades.",
+          "recordings": [
+            {
+              "id": "studio_batch_2d76e3075a044251/track_01_batch_story/1/31cab224-f299-3c6e-6d42-108a57ff83f1.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1795885865.8202233,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_01_batch_story/variation_01/31cab224-f299-3c6e-6d42-108a57ff83f1.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_01_batch_story/variation_01/31cab224-f299-3c6e-6d42-108a57ff83f1.flac"
+                }
+              ],
+              "filename": "31cab224-f299-3c6e-6d42-108a57ff83f1"
+            },
+            {
+              "id": "studio_batch_2d76e3075a044251/track_01_batch_story/1/52a575ca-2925-0ee9-de89-bffb43376fd4.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1795885865.8202233,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_01_batch_story/variation_01/52a575ca-2925-0ee9-de89-bffb43376fd4.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_01_batch_story/variation_01/52a575ca-2925-0ee9-de89-bffb43376fd4.flac"
+                }
+              ],
+              "filename": "52a575ca-2925-0ee9-de89-bffb43376fd4"
+            },
+            {
+              "id": "studio_batch_2d76e3075a044251/track_01_batch_story/1/b1153934-5713-02a5-2ac9-f990ca6c5ba6.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1795885865.8202233,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_01_batch_story/variation_01/b1153934-5713-02a5-2ac9-f990ca6c5ba6.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_01_batch_story/variation_01/b1153934-5713-02a5-2ac9-f990ca6c5ba6.flac"
+                }
+              ],
+              "filename": "b1153934-5713-02a5-2ac9-f990ca6c5ba6"
+            }
+          ]
+        },
+        {
+          "id": "winter_sunlight_the_temple_without_an_altar/track_02_the_temple_of_winter_sunlight/fb9986d2888836ef",
+          "title": "Track 02 The Temple Of Winter Sunlight",
+          "order": 2,
+          "prompt": "Luminous melodic ambient electronica instrumental, 72 BPM, warm analog synthesizer pads, delicate bell arpeggios, deep rounded bass and very soft electronic percussion. Slow steady pulse, spacious ascending melody, suspended major seventh harmonies, gentle glowing textures, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_2d76e3075a044251/track_02_the_temple_of_winter_sunlight/1/eb6c84f0-4a31-7487-714b-4fb7bb71078a.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1795885865.8202233,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_02_the_temple_of_winter_sunlight/variation_01/eb6c84f0-4a31-7487-714b-4fb7bb71078a.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_02_the_temple_of_winter_sunlight/variation_01/eb6c84f0-4a31-7487-714b-4fb7bb71078a.flac"
+                }
+              ],
+              "filename": "eb6c84f0-4a31-7487-714b-4fb7bb71078a"
+            },
+            {
+              "id": "studio_batch_2d76e3075a044251/track_02_the_temple_of_winter_sunlight/1/f542795d-686c-66ec-cf2d-9d019b8b01e3.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1795885865.8202233,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_02_the_temple_of_winter_sunlight/variation_01/f542795d-686c-66ec-cf2d-9d019b8b01e3.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_02_the_temple_of_winter_sunlight/variation_01/f542795d-686c-66ec-cf2d-9d019b8b01e3.flac"
+                }
+              ],
+              "filename": "f542795d-686c-66ec-cf2d-9d019b8b01e3"
+            },
+            {
+              "id": "studio_batch_2d76e3075a044251/track_02_the_temple_of_winter_sunlight/1/5f8ad5b9-ff1c-f625-53bc-edddf6b819a1.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1795885865.8202233,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_02_the_temple_of_winter_sunlight/variation_01/5f8ad5b9-ff1c-f625-53bc-edddf6b819a1.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_02_the_temple_of_winter_sunlight/variation_01/5f8ad5b9-ff1c-f625-53bc-edddf6b819a1.flac"
+                }
+              ],
+              "filename": "5f8ad5b9-ff1c-f625-53bc-edddf6b819a1"
+            }
+          ]
+        },
+        {
+          "id": "winter_sunlight_the_temple_without_an_altar/track_03_a_temple_without_an_altar/f6d85fe99d06416e",
+          "title": "Track 03 A Temple Without An Altar",
+          "order": 3,
+          "prompt": "Sacred atmospheric ambient electronic instrumental, 60 BPM, deep resonant synthesizer drones, warm sustained pads and distant glass-like harmonics. Slow repeating three-note motif, subtle harmonic movement, spacious natural reverb, solemn luminous atmosphere, no drums, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_2d76e3075a044251/track_03_a_temple_without_an_altar/1/872ace38-eaec-bc09-6d8f-72432ffcaf92.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1795885865.8202233,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_03_a_temple_without_an_altar/variation_01/872ace38-eaec-bc09-6d8f-72432ffcaf92.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_03_a_temple_without_an_altar/variation_01/872ace38-eaec-bc09-6d8f-72432ffcaf92.flac"
+                }
+              ],
+              "filename": "872ace38-eaec-bc09-6d8f-72432ffcaf92"
+            },
+            {
+              "id": "studio_batch_2d76e3075a044251/track_03_a_temple_without_an_altar/1/74918d9e-b32c-39a8-c7ce-e16a876e6e0a.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1795885865.8202233,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_03_a_temple_without_an_altar/variation_01/74918d9e-b32c-39a8-c7ce-e16a876e6e0a.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_03_a_temple_without_an_altar/variation_01/74918d9e-b32c-39a8-c7ce-e16a876e6e0a.flac"
+                }
+              ],
+              "filename": "74918d9e-b32c-39a8-c7ce-e16a876e6e0a"
+            },
+            {
+              "id": "studio_batch_2d76e3075a044251/track_03_a_temple_without_an_altar/1/1d349f7f-a0c9-5ccc-525c-ead9430c36a5.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1795885865.8202233,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_03_a_temple_without_an_altar/variation_01/1d349f7f-a0c9-5ccc-525c-ead9430c36a5.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_03_a_temple_without_an_altar/variation_01/1d349f7f-a0c9-5ccc-525c-ead9430c36a5.flac"
+                }
+              ],
+              "filename": "1d349f7f-a0c9-5ccc-525c-ead9430c36a5"
+            }
+          ]
+        },
+        {
+          "id": "winter_sunlight_the_temple_without_an_altar/track_04_the_godless_divine/42c81daa9e665565",
+          "title": "Track 04 The Godless Divine",
+          "order": 4,
+          "prompt": "Ethereal melodic ambient electronica instrumental, 68 BPM, expressive analog synthesizer lead, shimmering high-frequency textures, soft pulsing bass and delicate electronic percussion. Long ascending melodic phrases, suspended minor-to-major harmonies, gradual radiant crescendo, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_2d76e3075a044251/track_04_the_godless_divine/1/9a020e40-9a0e-c318-072f-94e2db053c50.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1795885865.8202233,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_04_the_godless_divine/variation_01/9a020e40-9a0e-c318-072f-94e2db053c50.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_04_the_godless_divine/variation_01/9a020e40-9a0e-c318-072f-94e2db053c50.flac"
+                }
+              ],
+              "filename": "9a020e40-9a0e-c318-072f-94e2db053c50"
+            },
+            {
+              "id": "studio_batch_2d76e3075a044251/track_04_the_godless_divine/1/016db947-4e62-0276-2be5-d52bb20c726a.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1795885865.8202233,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_04_the_godless_divine/variation_01/016db947-4e62-0276-2be5-d52bb20c726a.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_04_the_godless_divine/variation_01/016db947-4e62-0276-2be5-d52bb20c726a.flac"
+                }
+              ],
+              "filename": "016db947-4e62-0276-2be5-d52bb20c726a"
+            },
+            {
+              "id": "studio_batch_2d76e3075a044251/track_04_the_godless_divine/1/afd32818-9c23-1844-f14c-c85d41582042.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1795885865.8202233,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_04_the_godless_divine/variation_01/afd32818-9c23-1844-f14c-c85d41582042.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_04_the_godless_divine/variation_01/afd32818-9c23-1844-f14c-c85d41582042.flac"
+                }
+              ],
+              "filename": "afd32818-9c23-1844-f14c-c85d41582042"
+            }
+          ]
+        },
+        {
+          "id": "winter_sunlight_the_temple_without_an_altar/track_05_the_permanent_waiting_room/5b8360f39de7830d",
+          "title": "Track 05 The Permanent Waiting Room",
+          "order": 5,
+          "prompt": "Minimal ambient electronic instrumental, 64 BPM, intimate electric piano, warm analog synthesizer pads, deep soft bass and restrained electronic percussion. Patient repeating four-note melody, steady hypnotic pulse, gently unresolved harmonies, quiet contemplative atmosphere, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_2d76e3075a044251/track_05_the_permanent_waiting_room/1/7c81d608-85f0-8da0-0def-44b6299fae92.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1795885865.8202233,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_05_the_permanent_waiting_room/variation_01/7c81d608-85f0-8da0-0def-44b6299fae92.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_05_the_permanent_waiting_room/variation_01/7c81d608-85f0-8da0-0def-44b6299fae92.flac"
+                }
+              ],
+              "filename": "7c81d608-85f0-8da0-0def-44b6299fae92"
+            },
+            {
+              "id": "studio_batch_2d76e3075a044251/track_05_the_permanent_waiting_room/1/7a5bba1d-03b4-dc0e-c84b-b66cba15a167.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1795885865.8202233,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_05_the_permanent_waiting_room/variation_01/7a5bba1d-03b4-dc0e-c84b-b66cba15a167.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_05_the_permanent_waiting_room/variation_01/7a5bba1d-03b4-dc0e-c84b-b66cba15a167.flac"
+                }
+              ],
+              "filename": "7a5bba1d-03b4-dc0e-c84b-b66cba15a167"
+            },
+            {
+              "id": "studio_batch_2d76e3075a044251/track_05_the_permanent_waiting_room/1/c1e00564-fd1c-106b-7415-1473b23ca352.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1795885865.8202233,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_05_the_permanent_waiting_room/variation_01/c1e00564-fd1c-106b-7415-1473b23ca352.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_05_the_permanent_waiting_room/variation_01/c1e00564-fd1c-106b-7415-1473b23ca352.flac"
+                }
+              ],
+              "filename": "c1e00564-fd1c-106b-7415-1473b23ca352"
+            }
+          ]
+        },
+        {
+          "id": "winter_sunlight_the_temple_without_an_altar/track_06_words_kept_close_to_the_heart/f2f7446e8997b397",
+          "title": "Track 06 Words Kept Close To The Heart",
+          "order": 6,
+          "prompt": "Tender melodic ambient electronica instrumental, 70 BPM, warm synthesizer lead, intimate electric piano, rounded bass and soft electronic percussion. Affectionate descending melody, gentle continuous groove, rich minor seventh harmonies opening into warm major chords, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_2d76e3075a044251/track_06_words_kept_close_to_the_heart/1/23a6428f-ca72-c811-8dd9-be3ed828e30f.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1795885865.8202233,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_06_words_kept_close_to_the_heart/variation_01/23a6428f-ca72-c811-8dd9-be3ed828e30f.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_06_words_kept_close_to_the_heart/variation_01/23a6428f-ca72-c811-8dd9-be3ed828e30f.flac"
+                }
+              ],
+              "filename": "23a6428f-ca72-c811-8dd9-be3ed828e30f"
+            },
+            {
+              "id": "studio_batch_2d76e3075a044251/track_06_words_kept_close_to_the_heart/1/9b19aa97-9ee7-eab9-06c9-8dd06d463d60.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1795885865.8202233,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_06_words_kept_close_to_the_heart/variation_01/9b19aa97-9ee7-eab9-06c9-8dd06d463d60.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_06_words_kept_close_to_the_heart/variation_01/9b19aa97-9ee7-eab9-06c9-8dd06d463d60.flac"
+                }
+              ],
+              "filename": "9b19aa97-9ee7-eab9-06c9-8dd06d463d60"
+            },
+            {
+              "id": "studio_batch_2d76e3075a044251/track_06_words_kept_close_to_the_heart/1/ce660581-d664-88f9-fb14-c137da3bc19a.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1795885865.8202233,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_06_words_kept_close_to_the_heart/variation_01/ce660581-d664-88f9-fb14-c137da3bc19a.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_06_words_kept_close_to_the_heart/variation_01/ce660581-d664-88f9-fb14-c137da3bc19a.flac"
+                }
+              ],
+              "filename": "ce660581-d664-88f9-fb14-c137da3bc19a"
+            }
+          ]
+        },
+        {
+          "id": "winter_sunlight_the_temple_without_an_altar/track_07_an_envelope_made_of_silence/d2123e12e1c2dfa2",
+          "title": "Track 07 An Envelope Made Of Silence",
+          "order": 7,
+          "prompt": "Minimal atmospheric ambient electronic instrumental, 58 BPM, delicate bell-like synthesizer, deep sustained analog pads and faint pulsing bass. Sparse repeating melody, long resonant tones, suspended harmonies, restrained dynamics, spacious intimate production, no drums, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_2d76e3075a044251/track_07_an_envelope_made_of_silence/1/0991cc6b-7e35-e003-94f6-5377c60b3c0e.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1795885865.8202233,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_07_an_envelope_made_of_silence/variation_01/0991cc6b-7e35-e003-94f6-5377c60b3c0e.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_07_an_envelope_made_of_silence/variation_01/0991cc6b-7e35-e003-94f6-5377c60b3c0e.flac"
+                }
+              ],
+              "filename": "0991cc6b-7e35-e003-94f6-5377c60b3c0e"
+            },
+            {
+              "id": "studio_batch_2d76e3075a044251/track_07_an_envelope_made_of_silence/1/50171f72-3ea5-a7f1-19b0-e6bcc2babada.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1795885865.8202233,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_07_an_envelope_made_of_silence/variation_01/50171f72-3ea5-a7f1-19b0-e6bcc2babada.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_07_an_envelope_made_of_silence/variation_01/50171f72-3ea5-a7f1-19b0-e6bcc2babada.flac"
+                }
+              ],
+              "filename": "50171f72-3ea5-a7f1-19b0-e6bcc2babada"
+            },
+            {
+              "id": "studio_batch_2d76e3075a044251/track_07_an_envelope_made_of_silence/1/ff983dd1-ff82-2485-fd01-204794d41e4b.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1795885865.8202233,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_07_an_envelope_made_of_silence/variation_01/ff983dd1-ff82-2485-fd01-204794d41e4b.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_07_an_envelope_made_of_silence/variation_01/ff983dd1-ff82-2485-fd01-204794d41e4b.flac"
+                }
+              ],
+              "filename": "ff983dd1-ff82-2485-fd01-204794d41e4b"
+            }
+          ]
+        },
+        {
+          "id": "winter_sunlight_the_temple_without_an_altar/track_08_letters_to_the_unreachable/80603017e7f3b3ab",
+          "title": "Track 08 Letters To The Unreachable",
+          "order": 8,
+          "prompt": "Melancholic cinematic ambient electronica instrumental, 66 BPM, expressive analog synthesizer lead, deep warm bass, layered atmospheric pads and restrained electronic percussion. Slow descending melody, rich minor harmonies, gentle harmonic tension, gradual emotional expansion, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_2d76e3075a044251/track_08_letters_to_the_unreachable/1/e39dc846-9c09-c3d7-6e9d-2fafcde4d134.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1795885865.8202233,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_08_letters_to_the_unreachable/variation_01/e39dc846-9c09-c3d7-6e9d-2fafcde4d134.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_08_letters_to_the_unreachable/variation_01/e39dc846-9c09-c3d7-6e9d-2fafcde4d134.flac"
+                }
+              ],
+              "filename": "e39dc846-9c09-c3d7-6e9d-2fafcde4d134"
+            },
+            {
+              "id": "studio_batch_2d76e3075a044251/track_08_letters_to_the_unreachable/1/45f9adda-293e-372d-23ef-5ddbb1c89e07.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1795885865.8202233,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_08_letters_to_the_unreachable/variation_01/45f9adda-293e-372d-23ef-5ddbb1c89e07.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_08_letters_to_the_unreachable/variation_01/45f9adda-293e-372d-23ef-5ddbb1c89e07.flac"
+                }
+              ],
+              "filename": "45f9adda-293e-372d-23ef-5ddbb1c89e07"
+            },
+            {
+              "id": "studio_batch_2d76e3075a044251/track_08_letters_to_the_unreachable/1/9b344527-78ca-3f24-52b7-27577124d3dc.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1795885865.8202233,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_08_letters_to_the_unreachable/variation_01/9b344527-78ca-3f24-52b7-27577124d3dc.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_08_letters_to_the_unreachable/variation_01/9b344527-78ca-3f24-52b7-27577124d3dc.flac"
+                }
+              ],
+              "filename": "9b344527-78ca-3f24-52b7-27577124d3dc"
+            }
+          ]
+        },
+        {
+          "id": "winter_sunlight_the_temple_without_an_altar/track_09_the_sunlight_receives_everything/4c342cd50ba64282",
+          "title": "Track 09 The Sunlight Receives Everything",
+          "order": 9,
+          "prompt": "Luminous organic ambient electronic instrumental, 74 BPM, warm analog synthesizer arpeggios, soft sustained pads, rounded bass and gentle electronic percussion. Flowing ascending melody, steady relaxed pulse, rich major seventh harmonies, gradual warm crescendo, spacious peaceful atmosphere, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_2d76e3075a044251/track_09_the_sunlight_receives_everything/1/c0bcb628-e80d-715d-06ad-addc6e5f0232.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1795885865.8202233,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_09_the_sunlight_receives_everything/variation_01/c0bcb628-e80d-715d-06ad-addc6e5f0232.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_09_the_sunlight_receives_everything/variation_01/c0bcb628-e80d-715d-06ad-addc6e5f0232.flac"
+                }
+              ],
+              "filename": "c0bcb628-e80d-715d-06ad-addc6e5f0232"
+            },
+            {
+              "id": "studio_batch_2d76e3075a044251/track_09_the_sunlight_receives_everything/1/75fd68cc-00ac-c509-ea63-3902b656e906.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1795885865.8202233,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_09_the_sunlight_receives_everything/variation_01/75fd68cc-00ac-c509-ea63-3902b656e906.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_09_the_sunlight_receives_everything/variation_01/75fd68cc-00ac-c509-ea63-3902b656e906.flac"
+                }
+              ],
+              "filename": "75fd68cc-00ac-c509-ea63-3902b656e906"
+            },
+            {
+              "id": "studio_batch_2d76e3075a044251/track_09_the_sunlight_receives_everything/1/08b3cc04-7289-c323-179d-e129632f30f2.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1795885865.8202233,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_09_the_sunlight_receives_everything/variation_01/08b3cc04-7289-c323-179d-e129632f30f2.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_09_the_sunlight_receives_everything/variation_01/08b3cc04-7289-c323-179d-e129632f30f2.flac"
+                }
+              ],
+              "filename": "08b3cc04-7289-c323-179d-e129632f30f2"
+            }
+          ]
+        },
+        {
+          "id": "winter_sunlight_the_temple_without_an_altar/track_10_before_the_light_leaves_berlin/ec0547ef4aa16b54",
+          "title": "Track 10 Before The Light Leaves Berlin",
+          "order": 10,
+          "prompt": "Tender melodic ambient electronica instrumental, 62 BPM, intimate electric piano, warm analog synthesizer pads, delicate bell harmonics and deep soft bass. Slow repeating melody recalling the opening theme, suspended major-minor harmonies, gentle continuous pulse, long peaceful decrescendo, unresolved but affectionate ending, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_2d76e3075a044251/track_10_before_the_light_leaves_berlin/1/00f9cae6-2f32-48e0-ed49-b2e39fdb18dd.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1795885865.8202233,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_10_before_the_light_leaves_berlin/variation_01/00f9cae6-2f32-48e0-ed49-b2e39fdb18dd.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_10_before_the_light_leaves_berlin/variation_01/00f9cae6-2f32-48e0-ed49-b2e39fdb18dd.flac"
+                }
+              ],
+              "filename": "00f9cae6-2f32-48e0-ed49-b2e39fdb18dd"
+            },
+            {
+              "id": "studio_batch_2d76e3075a044251/track_10_before_the_light_leaves_berlin/1/11a1fdf6-6c87-6cf6-3716-269d79509e1b.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1795885865.8202233,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_10_before_the_light_leaves_berlin/variation_01/11a1fdf6-6c87-6cf6-3716-269d79509e1b.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_10_before_the_light_leaves_berlin/variation_01/11a1fdf6-6c87-6cf6-3716-269d79509e1b.flac"
+                }
+              ],
+              "filename": "11a1fdf6-6c87-6cf6-3716-269d79509e1b"
+            },
+            {
+              "id": "studio_batch_2d76e3075a044251/track_10_before_the_light_leaves_berlin/1/c595dc6b-c94b-19b3-9e97-9b44e361ff6a.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1795885865.8202233,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_10_before_the_light_leaves_berlin/variation_01/c595dc6b-c94b-19b3-9e97-9b44e361ff6a.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_2d76e3075a044251/track_10_before_the_light_leaves_berlin/variation_01/c595dc6b-c94b-19b3-9e97-9b44e361ff6a.flac"
+                }
+              ],
+              "filename": "c595dc6b-c94b-19b3-9e97-9b44e361ff6a"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
