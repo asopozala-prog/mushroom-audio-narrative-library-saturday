@@ -1783,6 +1783,265 @@
           ]
         }
       ]
+    },
+    {
+      "id": "cacifer_and_mei_coffee_on_a_cold_winter_morning",
+      "title": "Cacifer And Mei Coffee On A Cold Winter Morning",
+      "description": "On a cold December morning, Mei and her little grey cat Cacifer decide not to go anywhere, but to stay inside the warm Mushroom House with fresh coffee and a gently humming kettle. Cacifer settles close against her, his round fluffy belly warm and his tiny paws resting after years of extraordinary travelling. Together they remember forests, distant cities, hills, lakes, and all the mushrooms Mei has stopped to examine, each requiring Cacifer to rearrange his entire little body while clinging faithfully to her collar. He has travelled enormous distances without ever needing to walk very far himself, and he considers this a serious and highly demanding occupation. This morning there are no expeditions, no hurried departures, and no cold paths to follow, only the quiet pleasure of remembering their journeys together. As Mei drinks her coffee, Cacifer rests beside her, knowing that wherever they have travelled, home has always been close enough for his little paws to hold.",
+      "scenes": [
+        {
+          "id": "cacifer_and_mei_coffee_on_a_cold_winter_morning/track_01_batch_story/4ecb2e4f1a226fc4",
+          "title": "Track 01 Batch Story",
+          "order": 1,
+          "prompt": "On a cold December morning, Mei and her little grey cat Cacifer decide not to go anywhere, but to stay inside the warm Mushroom House with fresh coffee and a gently humming kettle. Cacifer settles close against her, his round fluffy belly warm and his tiny paws resting after years of extraordinary travelling. Together they remember forests, distant cities, hills, lakes, and all the mushrooms Mei has stopped to examine, each requiring Cacifer to rearrange his entire little body while clinging faithfully to her collar. He has travelled enormous distances without ever needing to walk very far himself, and he considers this a serious and highly demanding occupation. This morning there are no expeditions, no hurried departures, and no cold paths to follow, only the quiet pleasure of remembering their journeys together. As Mei drinks her coffee, Cacifer rests beside her, knowing that wherever they have travelled, home has always been close enough for his little paws to hold.",
+          "recordings": [
+            {
+              "id": "studio_batch_e1b6a8e3f59142ed/track_01_batch_story/2/40a9d8da-e97e-e788-c684-f2e59b778101.flac",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-b",
+              "route": "sft_lm",
+              "batch_size": 1,
+              "timestamp": 1796455924.3172216,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_e1b6a8e3f59142ed/track_01_batch_story/variation_02/40a9d8da-e97e-e788-c684-f2e59b778101.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_e1b6a8e3f59142ed/track_01_batch_story/variation_02/40a9d8da-e97e-e788-c684-f2e59b778101.flac"
+                }
+              ],
+              "filename": "40a9d8da-e97e-e788-c684-f2e59b778101"
+            }
+          ]
+        },
+        {
+          "id": "cacifer_and_mei_coffee_on_a_cold_winter_morning/track_02_the_coffee_can_wait_for_us/38b125a598e9fe04",
+          "title": "Track 02 The Coffee Can Wait For Us",
+          "order": 2,
+          "prompt": "Very soft instrumental cool jazz, 64 BPM, mellow tenor saxophone, warm upright bass and delicate brushed drums. Simple descending four-note melody, relaxed steady swing, gentle major seventh harmonies, intimate acoustic warmth, restrained dynamics, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_e1b6a8e3f59142ed/track_02_the_coffee_can_wait_for_us/2/634149e9-1c67-a841-c7ee-386c1d05e00a.flac",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-b",
+              "route": "sft_lm",
+              "batch_size": 1,
+              "timestamp": 1796455924.3172216,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_e1b6a8e3f59142ed/track_02_the_coffee_can_wait_for_us/variation_02/634149e9-1c67-a841-c7ee-386c1d05e00a.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_e1b6a8e3f59142ed/track_02_the_coffee_can_wait_for_us/variation_02/634149e9-1c67-a841-c7ee-386c1d05e00a.flac"
+                }
+              ],
+              "filename": "634149e9-1c67-a841-c7ee-386c1d05e00a"
+            }
+          ]
+        },
+        {
+          "id": "cacifer_and_mei_coffee_on_a_cold_winter_morning/track_03_little_paws_on_meis_collar/44b039470e1994b9",
+          "title": "Track 03 Little Paws On Meis Collar",
+          "order": 3,
+          "prompt": "Tender instrumental chamber jazz, 62 BPM, soft acoustic piano, mellow clarinet and warm upright bass. Short affectionate melodic phrases, slow measured pulse, delicate major seventh harmonies, gentle legato playing, intimate quiet atmosphere, no drums, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_e1b6a8e3f59142ed/track_03_little_paws_on_meis_collar/2/487481de-4e99-d919-6a3e-2c992656f519.flac",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-b",
+              "route": "sft_lm",
+              "batch_size": 1,
+              "timestamp": 1796455924.3172216,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_e1b6a8e3f59142ed/track_03_little_paws_on_meis_collar/variation_02/487481de-4e99-d919-6a3e-2c992656f519.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_e1b6a8e3f59142ed/track_03_little_paws_on_meis_collar/variation_02/487481de-4e99-d919-6a3e-2c992656f519.flac"
+                }
+              ],
+              "filename": "487481de-4e99-d919-6a3e-2c992656f519"
+            }
+          ]
+        },
+        {
+          "id": "cacifer_and_mei_coffee_on_a_cold_winter_morning/track_04_the_cat_who_travelled_everywhere/45f3cae0b042661f",
+          "title": "Track 04 The Cat Who Travelled Everywhere",
+          "order": 4,
+          "prompt": "Gentle instrumental cool jazz, 70 BPM, mellow alto saxophone, warm upright bass and very soft brushed drums. Light flowing melody, relaxed continuous swing, small playful melodic turns, warm major harmonies, restrained acoustic dynamics, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_e1b6a8e3f59142ed/track_04_the_cat_who_travelled_everywhere/2/1cf7e551-a478-552c-1e4c-e59910295f68.flac",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-b",
+              "route": "sft_lm",
+              "batch_size": 1,
+              "timestamp": 1796455924.3172216,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_e1b6a8e3f59142ed/track_04_the_cat_who_travelled_everywhere/variation_02/1cf7e551-a478-552c-1e4c-e59910295f68.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_e1b6a8e3f59142ed/track_04_the_cat_who_travelled_everywhere/variation_02/1cf7e551-a478-552c-1e4c-e59910295f68.flac"
+                }
+              ],
+              "filename": "1cf7e551-a478-552c-1e4c-e59910295f68"
+            }
+          ]
+        },
+        {
+          "id": "cacifer_and_mei_coffee_on_a_cold_winter_morning/track_05_every_mushroom_required_an_adjustment/f2e0ffd0e1375624",
+          "title": "Track 05 Every Mushroom Required An Adjustment",
+          "order": 5,
+          "prompt": "Playful soft instrumental piano trio jazz, 68 BPM, intimate acoustic piano, rounded upright bass and delicate brushed drums. Simple repeating three-note motif, tiny syncopated variations, gentle blues-inflected harmonies, relaxed steady swing, affectionate understated humor, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_e1b6a8e3f59142ed/track_05_every_mushroom_required_an_adjustment/2/4895e5bb-40f9-f7ac-c0e4-5221ebcefb37.flac",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-b",
+              "route": "sft_lm",
+              "batch_size": 1,
+              "timestamp": 1796455924.3172216,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_e1b6a8e3f59142ed/track_05_every_mushroom_required_an_adjustment/variation_02/4895e5bb-40f9-f7ac-c0e4-5221ebcefb37.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_e1b6a8e3f59142ed/track_05_every_mushroom_required_an_adjustment/variation_02/4895e5bb-40f9-f7ac-c0e4-5221ebcefb37.flac"
+                }
+              ],
+              "filename": "4895e5bb-40f9-f7ac-c0e4-5221ebcefb37"
+            }
+          ]
+        },
+        {
+          "id": "cacifer_and_mei_coffee_on_a_cold_winter_morning/track_06_forests_hills_and_distant_lakes/c4962464dc019014",
+          "title": "Track 06 Forests Hills And Distant Lakes",
+          "order": 6,
+          "prompt": "Melancholic tender instrumental chamber jazz, 60 BPM, lyrical tenor saxophone, soft acoustic piano and warm upright bass. Long unhurried melody, spacious phrasing, rich minor seventh harmonies slowly opening into gentle major chords, quiet nostalgic warmth, no drums, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_e1b6a8e3f59142ed/track_06_forests_hills_and_distant_lakes/2/229487fe-5f9b-8e00-ba64-6a5a2da2f589.flac",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-b",
+              "route": "sft_lm",
+              "batch_size": 1,
+              "timestamp": 1796455924.3172216,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_e1b6a8e3f59142ed/track_06_forests_hills_and_distant_lakes/variation_02/229487fe-5f9b-8e00-ba64-6a5a2da2f589.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_e1b6a8e3f59142ed/track_06_forests_hills_and_distant_lakes/variation_02/229487fe-5f9b-8e00-ba64-6a5a2da2f589.flac"
+                }
+              ],
+              "filename": "229487fe-5f9b-8e00-ba64-6a5a2da2f589"
+            }
+          ]
+        },
+        {
+          "id": "cacifer_and_mei_coffee_on_a_cold_winter_morning/track_07_the_kettle_hums_beside_the_window/b65d64250036c42f",
+          "title": "Track 07 The Kettle Hums Beside The Window",
+          "order": 7,
+          "prompt": "Minimal cozy instrumental jazz, 58 BPM, warm electric piano, deep rounded bass and very soft brushed percussion. Patient repeating four-note melody, slow continuous groove, gentle suspended major seventh harmonies, soft rounded attacks, intimate domestic stillness, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_e1b6a8e3f59142ed/track_07_the_kettle_hums_beside_the_window/2/da156e9f-69f3-7c22-8f34-48eba5936c54.flac",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-b",
+              "route": "sft_lm",
+              "batch_size": 1,
+              "timestamp": 1796455924.3172216,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_e1b6a8e3f59142ed/track_07_the_kettle_hums_beside_the_window/variation_02/da156e9f-69f3-7c22-8f34-48eba5936c54.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_e1b6a8e3f59142ed/track_07_the_kettle_hums_beside_the_window/variation_02/da156e9f-69f3-7c22-8f34-48eba5936c54.flac"
+                }
+              ],
+              "filename": "da156e9f-69f3-7c22-8f34-48eba5936c54"
+            }
+          ]
+        },
+        {
+          "id": "cacifer_and_mei_coffee_on_a_cold_winter_morning/track_08_a_highly_experienced_expedition_companion/5468d171e2c73fa2",
+          "title": "Track 08 A Highly Experienced Expedition Companion",
+          "order": 8,
+          "prompt": "Gentle playful instrumental cool jazz, 72 BPM, mellow clarinet, soft acoustic piano, warm upright bass and delicate brushed drums. Small confident ascending melody answered by affectionate descending phrases, relaxed light swing, warm major harmonies, restrained dynamics, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_e1b6a8e3f59142ed/track_08_a_highly_experienced_expedition_companion/2/f31501ee-32f8-5503-6006-509d18afcff7.flac",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-b",
+              "route": "sft_lm",
+              "batch_size": 1,
+              "timestamp": 1796455924.3172216,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_e1b6a8e3f59142ed/track_08_a_highly_experienced_expedition_companion/variation_02/f31501ee-32f8-5503-6006-509d18afcff7.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_e1b6a8e3f59142ed/track_08_a_highly_experienced_expedition_companion/variation_02/f31501ee-32f8-5503-6006-509d18afcff7.flac"
+                }
+              ],
+              "filename": "f31501ee-32f8-5503-6006-509d18afcff7"
+            }
+          ]
+        },
+        {
+          "id": "cacifer_and_mei_coffee_on_a_cold_winter_morning/track_09_home_is_where_the_little_paws_hold/590cbec4419d6185",
+          "title": "Track 09 Home Is Where The Little Paws Hold",
+          "order": 9,
+          "prompt": "Tender instrumental cool jazz, 62 BPM, breathy tenor saxophone, intimate acoustic piano, warm upright bass and very soft brushed drums. Simple returning melody recalling the opening coffee theme, slow relaxed swing, rich major seventh harmonies, gentle emotional warmth, long peaceful decrescendo, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_e1b6a8e3f59142ed/track_09_home_is_where_the_little_paws_hold/2/b3dfd9ec-3bb4-3fab-e360-713ce31f01ee.flac",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-b",
+              "route": "sft_lm",
+              "batch_size": 1,
+              "timestamp": 1796455924.3172216,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_e1b6a8e3f59142ed/track_09_home_is_where_the_little_paws_hold/variation_02/b3dfd9ec-3bb4-3fab-e360-713ce31f01ee.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_e1b6a8e3f59142ed/track_09_home_is_where_the_little_paws_hold/variation_02/b3dfd9ec-3bb4-3fab-e360-713ce31f01ee.flac"
+                }
+              ],
+              "filename": "b3dfd9ec-3bb4-3fab-e360-713ce31f01ee"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
