@@ -3613,6 +3613,421 @@
           ]
         }
       ]
+    },
+    {
+      "id": "flicker_and_the_wolves_a_conversation_without_words",
+      "title": "Flicker And The Wolves A Conversation Without Words",
+      "description": "At the end of blue hour, Flicker and four wolves remain motionless in a winter forest beneath a thin crescent moon, surrounded by dark trees, patches of snow, and moss-covered roots. The wolves come from an ancient wilderness, where survival is understood through hunger, territory, danger, and the knowledge carried by generations of wild creatures; to them, Flicker might be prey, a threat, or simply an unfamiliar visitor. Flicker belongs to the same natural world, yet his travels have taught him about modern humans, families, cities, money, and the strange economies through which creatures exchange things and make homes. They possess different kinds of knowledge, and neither can translate the other's experience into a shared language. Through breathing, posture, listening, and the smallest movements, they begin a conversation in which curiosity and danger remain inseparable. Nobody knows whether the encounter will end in recognition or conflict, but for a little while, five wild creatures hold their different worlds together in silence.",
+      "scenes": [
+        {
+          "id": "flicker_and_the_wolves_a_conversation_without_words/track_01_batch_story/b6c9489578492843",
+          "title": "Track 01 Batch Story",
+          "order": 1,
+          "prompt": "At the end of blue hour, Flicker and four wolves remain motionless in a winter forest beneath a thin crescent moon, surrounded by dark trees, patches of snow, and moss-covered roots. The wolves come from an ancient wilderness, where survival is understood through hunger, territory, danger, and the knowledge carried by generations of wild creatures; to them, Flicker might be prey, a threat, or simply an unfamiliar visitor. Flicker belongs to the same natural world, yet his travels have taught him about modern humans, families, cities, money, and the strange economies through which creatures exchange things and make homes. They possess different kinds of knowledge, and neither can translate the other's experience into a shared language. Through breathing, posture, listening, and the smallest movements, they begin a conversation in which curiosity and danger remain inseparable. Nobody knows whether the encounter will end in recognition or conflict, but for a little while, five wild creatures hold their different worlds together in silence.",
+          "recordings": [
+            {
+              "id": "studio_batch_c40106d6bd624026/track_01_batch_story/1/7d3029e0-3357-3870-1aee-09f2c085e1bc.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797714335.2298226,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_c40106d6bd624026/track_01_batch_story/variation_01/7d3029e0-3357-3870-1aee-09f2c085e1bc.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_c40106d6bd624026/track_01_batch_story/variation_01/7d3029e0-3357-3870-1aee-09f2c085e1bc.flac"
+                }
+              ],
+              "filename": "7d3029e0-3357-3870-1aee-09f2c085e1bc"
+            },
+            {
+              "id": "studio_batch_c40106d6bd624026/track_01_batch_story/1/9dc0809b-1460-60d3-0936-6e7c44d00445.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797714335.2298226,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_c40106d6bd624026/track_01_batch_story/variation_01/9dc0809b-1460-60d3-0936-6e7c44d00445.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_c40106d6bd624026/track_01_batch_story/variation_01/9dc0809b-1460-60d3-0936-6e7c44d00445.flac"
+                }
+              ],
+              "filename": "9dc0809b-1460-60d3-0936-6e7c44d00445"
+            },
+            {
+              "id": "studio_batch_c40106d6bd624026/track_01_batch_story/1/3a699f6f-598f-e77d-7c74-81d186220889.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797714335.2298226,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_c40106d6bd624026/track_01_batch_story/variation_01/3a699f6f-598f-e77d-7c74-81d186220889.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_c40106d6bd624026/track_01_batch_story/variation_01/3a699f6f-598f-e77d-7c74-81d186220889.flac"
+                }
+              ],
+              "filename": "3a699f6f-598f-e77d-7c74-81d186220889"
+            }
+          ]
+        },
+        {
+          "id": "flicker_and_the_wolves_a_conversation_without_words/track_02_the_wilderness_asks_who_are_you/f8bf6084f6575ada",
+          "title": "Track 02 The Wilderness Asks Who Are You",
+          "order": 2,
+          "prompt": "Dark cinematic orchestral suspense instrumental, 76 BPM, low contrabass strings, muted cellos, bass clarinet and deep analog synthesizer drones. Repeating four-note string ostinato, restrained uneven accents, tense minor-second harmonies, gradual layered crescendo, controlled predatory energy without explosive percussion, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_c40106d6bd624026/track_02_the_wilderness_asks_who_are_you/1/8675cf59-8f86-03ba-3f7c-09736be3fa78.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797714335.2298226,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_c40106d6bd624026/track_02_the_wilderness_asks_who_are_you/variation_01/8675cf59-8f86-03ba-3f7c-09736be3fa78.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_c40106d6bd624026/track_02_the_wilderness_asks_who_are_you/variation_01/8675cf59-8f86-03ba-3f7c-09736be3fa78.flac"
+                }
+              ],
+              "filename": "8675cf59-8f86-03ba-3f7c-09736be3fa78"
+            },
+            {
+              "id": "studio_batch_c40106d6bd624026/track_02_the_wilderness_asks_who_are_you/1/8edc199b-3daa-cef5-22f5-d03de054efb6.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797714335.2298226,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_c40106d6bd624026/track_02_the_wilderness_asks_who_are_you/variation_01/8edc199b-3daa-cef5-22f5-d03de054efb6.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_c40106d6bd624026/track_02_the_wilderness_asks_who_are_you/variation_01/8edc199b-3daa-cef5-22f5-d03de054efb6.flac"
+                }
+              ],
+              "filename": "8edc199b-3daa-cef5-22f5-d03de054efb6"
+            },
+            {
+              "id": "studio_batch_c40106d6bd624026/track_02_the_wilderness_asks_who_are_you/1/f72a18d3-f332-f931-1020-7e0c61ef05fe.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797714335.2298226,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_c40106d6bd624026/track_02_the_wilderness_asks_who_are_you/variation_01/f72a18d3-f332-f931-1020-7e0c61ef05fe.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_c40106d6bd624026/track_02_the_wilderness_asks_who_are_you/variation_01/f72a18d3-f332-f931-1020-7e0c61ef05fe.flac"
+                }
+              ],
+              "filename": "f72a18d3-f332-f931-1020-7e0c61ef05fe"
+            }
+          ]
+        },
+        {
+          "id": "flicker_and_the_wolves_a_conversation_without_words/track_03_flicker_carries_the_world_of_humans/9070069dc861faa5",
+          "title": "Track 03 Flicker Carries The World Of Humans",
+          "order": 3,
+          "prompt": "Melancholic cinematic electronic chamber instrumental, 64 BPM, expressive solo cello, intimate electric piano, warm analog synthesizer pads and distant violin harmonics. Long ascending cello melody answered by delicate piano phrases, suspended minor-to-major harmonies, spacious reverberation, tender emotional complexity, no drums, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_c40106d6bd624026/track_03_flicker_carries_the_world_of_humans/1/2eacd834-8a3b-9dfe-03dc-ebc4aedfb9df.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797714335.2298226,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_c40106d6bd624026/track_03_flicker_carries_the_world_of_humans/variation_01/2eacd834-8a3b-9dfe-03dc-ebc4aedfb9df.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_c40106d6bd624026/track_03_flicker_carries_the_world_of_humans/variation_01/2eacd834-8a3b-9dfe-03dc-ebc4aedfb9df.flac"
+                }
+              ],
+              "filename": "2eacd834-8a3b-9dfe-03dc-ebc4aedfb9df"
+            },
+            {
+              "id": "studio_batch_c40106d6bd624026/track_03_flicker_carries_the_world_of_humans/1/e35f9d5a-4bd5-2928-6441-11682fe66e1c.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797714335.2298226,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_c40106d6bd624026/track_03_flicker_carries_the_world_of_humans/variation_01/e35f9d5a-4bd5-2928-6441-11682fe66e1c.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_c40106d6bd624026/track_03_flicker_carries_the_world_of_humans/variation_01/e35f9d5a-4bd5-2928-6441-11682fe66e1c.flac"
+                }
+              ],
+              "filename": "e35f9d5a-4bd5-2928-6441-11682fe66e1c"
+            },
+            {
+              "id": "studio_batch_c40106d6bd624026/track_03_flicker_carries_the_world_of_humans/1/abe0421a-ae72-49de-b017-03ffed0e3002.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797714335.2298226,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_c40106d6bd624026/track_03_flicker_carries_the_world_of_humans/variation_01/abe0421a-ae72-49de-b017-03ffed0e3002.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_c40106d6bd624026/track_03_flicker_carries_the_world_of_humans/variation_01/abe0421a-ae72-49de-b017-03ffed0e3002.flac"
+                }
+              ],
+              "filename": "abe0421a-ae72-49de-b017-03ffed0e3002"
+            }
+          ]
+        },
+        {
+          "id": "flicker_and_the_wolves_a_conversation_without_words/track_04_prey_threat_or_someone_new/0a78183ea9e7c42b",
+          "title": "Track 04 Prey Threat Or Someone New",
+          "order": 4,
+          "prompt": "Psychological thriller orchestral instrumental, 108 BPM, muted violins, low cellos, contrabass clarinet and deep pulsing synthesizer bass. Rapid quiet string ostinato beneath sparse descending brass-like phrases, chromatic harmonic tension, shifting rhythmic accents, controlled dramatic crescendo without loud impacts, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_c40106d6bd624026/track_04_prey_threat_or_someone_new/1/53563d90-d55f-994c-6d0b-d775a93434d8.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797714335.2298226,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_c40106d6bd624026/track_04_prey_threat_or_someone_new/variation_01/53563d90-d55f-994c-6d0b-d775a93434d8.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_c40106d6bd624026/track_04_prey_threat_or_someone_new/variation_01/53563d90-d55f-994c-6d0b-d775a93434d8.flac"
+                }
+              ],
+              "filename": "53563d90-d55f-994c-6d0b-d775a93434d8"
+            },
+            {
+              "id": "studio_batch_c40106d6bd624026/track_04_prey_threat_or_someone_new/1/215aa48b-03a2-308b-c813-7e0a180c4fef.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797714335.2298226,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_c40106d6bd624026/track_04_prey_threat_or_someone_new/variation_01/215aa48b-03a2-308b-c813-7e0a180c4fef.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_c40106d6bd624026/track_04_prey_threat_or_someone_new/variation_01/215aa48b-03a2-308b-c813-7e0a180c4fef.flac"
+                }
+              ],
+              "filename": "215aa48b-03a2-308b-c813-7e0a180c4fef"
+            },
+            {
+              "id": "studio_batch_c40106d6bd624026/track_04_prey_threat_or_someone_new/1/9372d4c0-62b1-5fbc-9e7f-6dce062867d4.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797714335.2298226,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_c40106d6bd624026/track_04_prey_threat_or_someone_new/variation_01/9372d4c0-62b1-5fbc-9e7f-6dce062867d4.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_c40106d6bd624026/track_04_prey_threat_or_someone_new/variation_01/9372d4c0-62b1-5fbc-9e7f-6dce062867d4.flac"
+                }
+              ],
+              "filename": "9372d4c0-62b1-5fbc-9e7f-6dce062867d4"
+            }
+          ]
+        },
+        {
+          "id": "flicker_and_the_wolves_a_conversation_without_words/track_05_two_languages_without_a_single_word/d8b5e0ad6ae8f3b5",
+          "title": "Track 05 Two Languages Without A Single Word",
+          "order": 5,
+          "prompt": "Mysterious cinematic ambient chamber instrumental, 82 BPM, expressive solo violin, deep solo cello, bass clarinet and warm sustained synthesizer pads. Two contrasting melodic motifs alternate between high and low registers, subtle rhythmic displacement, unresolved modal harmonies, gradual intertwining phrases, restrained tension and curiosity, no percussion, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_c40106d6bd624026/track_05_two_languages_without_a_single_word/1/6036e217-6fd0-ddaa-c38d-123a7f4ed2c5.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797714335.2298226,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_c40106d6bd624026/track_05_two_languages_without_a_single_word/variation_01/6036e217-6fd0-ddaa-c38d-123a7f4ed2c5.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_c40106d6bd624026/track_05_two_languages_without_a_single_word/variation_01/6036e217-6fd0-ddaa-c38d-123a7f4ed2c5.flac"
+                }
+              ],
+              "filename": "6036e217-6fd0-ddaa-c38d-123a7f4ed2c5"
+            },
+            {
+              "id": "studio_batch_c40106d6bd624026/track_05_two_languages_without_a_single_word/1/03587753-14c2-15db-b857-3c46de3ebf80.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797714335.2298226,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_c40106d6bd624026/track_05_two_languages_without_a_single_word/variation_01/03587753-14c2-15db-b857-3c46de3ebf80.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_c40106d6bd624026/track_05_two_languages_without_a_single_word/variation_01/03587753-14c2-15db-b857-3c46de3ebf80.flac"
+                }
+              ],
+              "filename": "03587753-14c2-15db-b857-3c46de3ebf80"
+            },
+            {
+              "id": "studio_batch_c40106d6bd624026/track_05_two_languages_without_a_single_word/1/9f9822fd-b1c1-68d3-1d90-373dd990c3f5.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797714335.2298226,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_c40106d6bd624026/track_05_two_languages_without_a_single_word/variation_01/9f9822fd-b1c1-68d3-1d90-373dd990c3f5.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_c40106d6bd624026/track_05_two_languages_without_a_single_word/variation_01/9f9822fd-b1c1-68d3-1d90-373dd990c3f5.flac"
+                }
+              ],
+              "filename": "9f9822fd-b1c1-68d3-1d90-373dd990c3f5"
+            }
+          ]
+        },
+        {
+          "id": "flicker_and_the_wolves_a_conversation_without_words/track_06_the_silence_decides_nothing/fa00520cf551f0c0",
+          "title": "Track 06 The Silence Decides Nothing",
+          "order": 6,
+          "prompt": "Expansive psychological cinema soundtrack instrumental, 92 BPM, warm string ensemble, expressive solo cello, distant French horn, deep analog synthesizer drones and soft pulsing bass. A repeating three-note motif gradually develops into a broad ascending melody, tense minor harmonies opening briefly into luminous suspended major chords before returning to ambiguity, slow dramatic crescendo followed by an unresolved fading ending, no aggressive percussion, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_c40106d6bd624026/track_06_the_silence_decides_nothing/1/cd5da80a-1503-0aed-4afa-7ceba8934872.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797714335.2298226,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_c40106d6bd624026/track_06_the_silence_decides_nothing/variation_01/cd5da80a-1503-0aed-4afa-7ceba8934872.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_c40106d6bd624026/track_06_the_silence_decides_nothing/variation_01/cd5da80a-1503-0aed-4afa-7ceba8934872.flac"
+                }
+              ],
+              "filename": "cd5da80a-1503-0aed-4afa-7ceba8934872"
+            },
+            {
+              "id": "studio_batch_c40106d6bd624026/track_06_the_silence_decides_nothing/1/19b3bf13-7147-9323-6ca0-fbc6fbf399bd.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797714335.2298226,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_c40106d6bd624026/track_06_the_silence_decides_nothing/variation_01/19b3bf13-7147-9323-6ca0-fbc6fbf399bd.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_c40106d6bd624026/track_06_the_silence_decides_nothing/variation_01/19b3bf13-7147-9323-6ca0-fbc6fbf399bd.flac"
+                }
+              ],
+              "filename": "19b3bf13-7147-9323-6ca0-fbc6fbf399bd"
+            },
+            {
+              "id": "studio_batch_c40106d6bd624026/track_06_the_silence_decides_nothing/1/6f314a75-75a1-3325-2b8b-6de1bd4b8a6b.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797714335.2298226,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_c40106d6bd624026/track_06_the_silence_decides_nothing/variation_01/6f314a75-75a1-3325-2b8b-6de1bd4b8a6b.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-saturday/main/studio_batch_c40106d6bd624026/track_06_the_silence_decides_nothing/variation_01/6f314a75-75a1-3325-2b8b-6de1bd4b8a6b.flac"
+                }
+              ],
+              "filename": "6f314a75-75a1-3325-2b8b-6de1bd4b8a6b"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
